@@ -152,7 +152,7 @@
   font-family: Arial, sans-serif;
 }
 
-.a3 .left p {
+.a3 .left h2 {
   margin: 0;
   font-size: 35px;
   font-weight: 400;
@@ -361,7 +361,7 @@
     padding: 40px 5%;
   }
 
-  .a3 .left p {
+  .a3 .left h2 {
     font-size: 32px;
   }
 
@@ -377,7 +377,7 @@
     padding: 32px 20px;
   }
 
-  .a3 .left p {
+  .a3 .left h2 {
     font-size: 30px;
   }
 
@@ -503,3 +503,87 @@
   
 }
 
+/* Sources Section */
+
+.sources-section {
+    width: 100%;
+    padding: 20px 5.2% 20px;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    border-top: 1px solid #dce5ef;
+    border-bottom: 2px solid #f0f5fc;
+    box-sizing: border-box;
+}
+
+/* Sources heading */
+
+.sources-section h2 {
+    margin: 0 0 12px;
+    color: #38536f;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* Sources text */
+
+.sources-section p {
+    margin: 0;
+    color: #71869f;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Links */
+
+.sources-section a {
+    color: #71869f;
+    text-decoration: none;
+}
+
+.sources-section a:hover {
+    color: #2160ff;
+    text-decoration: underline;
+}
+
+/* Keyboard accessibility */
+
+.sources-section a:focus-visible {
+    outline: 2px solid #2160ff;
+    outline-offset: 3px;
+}
+
+
+/* Tablet */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .sources-section {
+        padding: 26px 4%;
+    }
+
+    .sources-section p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .sources-section {
+        padding: 24px 20px;
+    }
+
+    .sources-section h2 {
+        font-size: 14px;
+    }
+
+    .sources-section p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+}

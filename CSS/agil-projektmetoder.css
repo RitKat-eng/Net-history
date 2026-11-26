@@ -69,29 +69,22 @@ img {
 
 .agile-intro {
   display: flex;
+  width: 100%;
   justify-content: space-between;
   align-items: flex-end;
-  gap: 32px;
+  gap: 24px;
 }
 
 .agile-intro p {
-  flex: 1;
-  max-width: 820px;
+   flex: 1 1 0;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   margin: 0;
   color: #38536f;
   font-size: 18px;
   line-height: 1.65;
 }
-
-.agile-reading-time {
-  flex-shrink: 0;
-  align-self: flex-end;
-  padding-bottom: 2px;
-  color: #607894;
-  font-size: 14px;
-  white-space: nowrap;
-}
-
 
 /* SECTION 2: PLANERA*/
 
@@ -102,7 +95,6 @@ img {
   gap: 60px;
   align-items: center;
   width: 100%;
-  padding: 40px 2.3%;
   background-color: #ffffff;
   color: #142d47;
 }
@@ -113,7 +105,7 @@ img {
   min-width: 0;
 }
 
-.card1 h3 {
+.card1 span {
   margin: 0 0 24px;
   color: #2160ff;
   font-size: 16px;
@@ -282,10 +274,7 @@ img {
     line-height: 1.6;
   }
 
-  .agile-reading-time {
-    align-self: flex-start;
-    font-size: 13px;
-  }
+  
 
   /* Planera section */
 
@@ -370,7 +359,7 @@ img {
   margin-bottom: 52px;
 }
 
-.sprint-hero h3 {
+.sprint-hero span {
   margin: 0 0 22px;
   color: #2160ff;
   font-size: 22px;
@@ -571,8 +560,8 @@ img {
   flex-shrink: 0;
   padding: 15px 24px;
   border-radius: 30px;
-  background-color: #e7efff;
-  color: #2160ff;
+  background-color: #DBE6FF;
+  color: #0037C2;
   font-size: 18px;
   font-weight: 500;
   white-space: nowrap;
@@ -721,8 +710,8 @@ img {
   flex-shrink: 0;
   border-radius: 50%;
   background-color: #ffffff;
-  color: #71869f;
-  font-size: 14px;
+  color: #39516F;
+  font-size: 16px;
 }
 
 /* Task cards */
@@ -753,7 +742,7 @@ img {
 
 .task-card > p {
   margin: 0 0 22px;
-  color: #38536f;
+  color: #485A6A;
   font-size: 16px;
   line-height: 1.5;
 }
@@ -766,8 +755,8 @@ img {
   gap: 12px;
   padding-top: 18px;
   border-top: 1px solid #dce5f0;
-  color: #71869f;
-  font-size: 14px;
+  color: #445664;
+  font-size: 16px;
 }
 
 /* Status symbols */
@@ -797,7 +786,7 @@ img {
 /* Caption below the board */
 .board-caption {
   margin: 12px 0 0;
-  color: #71869f;
+  color: #485A6A;
   font-family: Arial, sans-serif;
   font-size: 14px;
   line-height: 1.6;
@@ -988,7 +977,7 @@ img {
 }
 
 /* Small blue headings */
-.retrospective-column h3 {
+.retrospective-column span {
   margin: 0 0 18px;
   color: #2160ff;
   font-size: 12px;
@@ -1085,7 +1074,7 @@ img {
     padding: 32px 20px;
   }
 
-  .retrospective-column h3 {
+  .retrospective-column span  {
     margin-bottom: 16px;
     font-size: 12px;
   }
@@ -1118,4 +1107,114 @@ img {
   .retrospective-text {
     margin-bottom: 22px;
   }
+}
+/* Egen reflektion */
+
+.Egen-reflektion {
+  width: 100%;
+  padding: 64px 5.2%;
+  background-color: #142d47;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.Egen-reflektion-container {
+  max-width: 1200px;
+  margin: 0 auto;
+ margin: 0 0 22px;
+  color: #e1eaf5;
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.Egen-reflektion h2 {
+  margin: auto;
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 1.2;
+
+}
+
+.Egen-reflektion-container p {
+  margin-bottom: 0;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .Egen-reflektion {
+    padding: 36px 20px;
+  }
+
+  .Egen-reflektion h2 {
+    font-size: 30px;
+  }
+
+  .Egen-reflektion-container  p {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+}
+
+/* Sources Section */
+
+.sources-section {
+    width: 100%;
+    padding: 28px 5.2% 32px;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    border-bottom: 2px solid #f0f5fc;
+}
+
+.sources-section h2 {
+    margin: 0 0 12px;
+    color: #38536f;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.sources-section p {
+    margin: 0;
+    color: #71869f;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.sources-section a {
+    color: #445964;
+    text-decoration: none;
+}
+
+.sources-section a:hover {
+    color: #2160ff;
+    text-decoration: underline;
+}
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .sources-section {
+        padding: 26px 4%;
+    }
+
+    .sources-section h2 {
+        font-size: 14px;
+    }
+
+    .sources-section p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+}
+/* Mobile */
+
+@media (max-width: 600px){ 
+
+    .sources-section {
+        padding: 24px 20px;
+    }
+
+    .sources-section p {
+        font-size: 12px;
+    }
+
 }

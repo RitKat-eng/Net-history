@@ -2,7 +2,7 @@
 /* Hero section: 1969  */
 
 .description-1969 {
-    max-width: 1328px;
+     width: 100%;
     margin: 0 auto;
     padding: 64px 24px;
 
@@ -95,8 +95,8 @@
 
 /* Läsningstid */
 
-.action-1969 h7 {
-    color: #657c98;
+.hero-reading-time {
+    color: #475B6B;
     font-size: 12px;
     font-weight: 400;
 }
@@ -139,7 +139,7 @@
 .internet-info-icon {
     grid-column: 1;
     grid-row: 1 / span 2;
-    color: #1769ff;
+    color: #0042BD;
     font-size: 22px;
     line-height: 1.2;
 }
@@ -225,10 +225,9 @@
 /*Nätets milstolpar*/
 
 .nätets-milstolpar {
-     width: 100%;
-    max-width: none;
+    width: 100%;
     margin: 0;
-    padding: 64px max(24px, calc((100% - 1328px) / 2));
+    padding: 64px, 24px;
     background-color: #ffffff;
 }
 
@@ -372,6 +371,7 @@
 
 .perspektiv-section {
     width: 100%;
+    max-width: 100%;
     background-color: #f1f5fb;
     padding: 64px 24px;
     box-sizing: border-box;
@@ -382,7 +382,7 @@
 
 .perspektiv-container {
     width: 100%;
-    max-width: 1328px;
+    max-width: 100%;
     margin: 0 auto;
 }
 
@@ -391,7 +391,7 @@
 
 .perspektiv-top h3 {
     margin: 0 0 12px;
-    color: #1769ff;
+    color: #0046C7;
     font-size: 12px;
     font-weight: 700;
 }
@@ -745,7 +745,7 @@
 }
 
 .feedback-container {
-    max-width: 1328px;
+    max-width: 100%;
     margin: 0 auto;
     display: grid;
     grid-template-columns: 0.8fr 1.2fr;
@@ -803,7 +803,7 @@
 }
 
 .feedback-required-note {
-    color: #71839b;
+    color: #455568;
     font-size: 12px;
     margin: 2px 0 22px;
 }
@@ -928,7 +928,7 @@
 }
 
 .feedback-form-note {
-    color: #71839b;
+    color: #424F5C;
     font-size: 12px;
     line-height: 1.6;
     margin: 22px 0 0;

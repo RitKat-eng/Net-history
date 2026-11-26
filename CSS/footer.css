@@ -8,8 +8,10 @@
 }
 
 .footer-container {
-    max-width: 1300px;
-    margin: 0 auto;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    box-sizing: border-box;
 }
 
 .footer-top {
@@ -60,7 +62,7 @@
 }
 
 .footer-bottom p {
-    color: #627a96;
+    color: #424F5C;
     font-size: 14px;
     margin: 0;
 }
