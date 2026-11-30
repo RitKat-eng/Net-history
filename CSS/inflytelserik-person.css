@@ -352,7 +352,7 @@
 
 
 
-/* Tablet and mobile rules will be grouped here later */
+/* Tablet and mobile  */
 
 @media (max-width: 800px) {
   .a3 {
@@ -503,6 +503,51 @@
   
 }
 
+/* Egen reflektion */
+
+.Egen-reflektion {
+  width: 100%;
+  padding: 64px 5.2%;
+  background-color: #142d47;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.Egen-reflektion-container {
+  max-width: 1200px;
+  margin: 0 0 22px;
+  color: #e1eaf5;
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.Egen-reflektion h2 {
+  margin: 0 0 22px;
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 1.2;
+
+}
+
+.Egen-reflektion-container p {
+  margin-bottom: 0;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .Egen-reflektion {
+    padding: 36px 20px;
+  }
+
+  .Egen-reflektion h2 {
+    font-size: 30px;
+  }
+
+  .Egen-reflektion-container  p {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+}
 /* Sources Section */
 
 .sources-section {
